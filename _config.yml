@@ -16,7 +16,6 @@ plugins:
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: post}
-# Paste the Search Console code here, then remove the # signs
-# webmaster_verifications:
-#   google: CODE
+webmaster_verifications:
+  google: zmsjCqWfQEPDxtPQFVUQFG3Tmoe5dcA8jl2oU6VT7zU
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
