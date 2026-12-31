@@ -75,7 +75,7 @@ The last step is where most iPhone users get stuck. Safari saves to the Files ap
 
 A computer is the best choice for more than one or two clips, because you can rename files as you go. TikTok downloads tend to have names made of random numbers. A name such as `creator-topic-date.mp4` will save you time in a month.
 
-If you'd like a page to start with, we run [iSnaptik](https://isnaptik.com/), a browser-based TikTok downloader that works from a pasted link. It's our own site, so weigh that recommendation accordingly and apply the safety check below to it as you would to any other.
+If you'd like a page to start with, we run [iSnaptik.com](https://isnaptik.com/), a browser-based TikTok downloader that works from a pasted link. It's our own site, so weigh that recommendation accordingly and apply the safety check below to it as you would to any other.
 
 ## The right kind of link
 

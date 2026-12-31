@@ -5,7 +5,7 @@ category: apk
 ---
 A proxy server is an ordinary piece of internet plumbing. It passes your traffic along on your behalf. In Free Fire circles the phrase has come to mean something else: an app or a set of phone settings that promises headshots, aim assistance or free diamonds. The first meaning can't do those things, and the second gets accounts banned.
 
-This guide explains what a proxy can physically change between your phone and Garena's servers, so you can judge any claim yourself. It then covers what helps with high ping. We don't provide proxy files, settings or links.
+This guide explains what a proxy can physically change between your phone and Garena's servers, so you can judge any claim yourself. It then covers what helps with high ping. We don't host files or give setup steps for cheats.
 
 Last checked: 31 December 2026.
 
@@ -31,7 +31,9 @@ A proxy sits on the road between the phone and the server. It can forward messag
 
 The certificate is the step to understand. Your phone trusts a short list of organisations to confirm that a secure connection is real. When you add a stranger's certificate to that list, the stranger can pretend to be other sites and services while your traffic passes through their server. Apps with good protection will notice and refuse to connect. Others may not.
 
-So the price on the seller's page is only part of what you pay. The rest is trust in a person whose business is selling cheats.
+**A separate modified client** is a third thing that gets called a proxy server. It doesn't sit between your phone and Garena at all. It is a changed copy of the game that connects to its own servers. [Astute Beta Server FF](https://astutebetaservers.net/), covered on a site our team runs, is an example. That page describes it as an unofficial client for trying test content, says Garena doesn't support it, and says test items don't carry over to your normal inventory. It also warns that using it may put a Free Fire account at risk, even if you sign in with a guest account. Garena's rules on modified clients, listed below, are the reason.
+
+With paid cheat panels, the price on the seller's page is only part of what you pay. The rest is trust in a person whose business is selling cheats.
 
 ## Claims you'll see, checked against how the game works
 
@@ -197,4 +199,4 @@ Not everyone who beats you is cheating. Watch the replay before you report. Good
 
 ## How this guide was put together
 
-The ban reasons come from Garena's published notice. The explanations of networks and certificates are general technical knowledge. We didn't buy, install or test any cheat, and we name none, since a list would only help people find them. Tell us about mistakes [on GitHub](https://github.com/NataliaItani/Droidaku/issues).
+The ban reasons come from Garena's published notice. The explanations of networks and certificates are general technical knowledge. We didn't buy, install or test any cheat for this guide. The Droidaku team also runs astutebetaservers.net, which is linked once above, so we have an interest in that topic. Tell us about mistakes [on GitHub](https://github.com/NataliaItani/Droidaku/issues).

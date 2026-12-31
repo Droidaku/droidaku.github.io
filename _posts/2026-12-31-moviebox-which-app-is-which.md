@@ -48,6 +48,8 @@ People get frustrated when one site offers version 3, another offers 16 and a th
 
 Version numbers are chosen by whoever builds the app. Since several groups use the name, there are several number series, and you can't compare them with one another. A higher number from a stranger isn't an update to your app. It's a different app.
 
+The package name settles it. The invite-only app covered in our team's independent guide to [Moviebox Pro](https://movieboxpro.net/), for example, uses the package name `com.movieboxpro.android`. If yours shows something else, you have a different product, whatever the icon says. That guide also states that the app isn't a licensed service and isn't free of risk, so the checks below apply to it too.
+
 Android can confirm it for you. If you install a file over an existing app and Android refuses because of a conflict, the two were signed by different people. Uninstalling the old one to force the new one in is exactly the wrong response, since you'd be removing the only check that worked.
 
 ## The real risks, sorted by how likely they are
@@ -176,4 +178,4 @@ Finally, search for the name together with "refund" or "charged". Complaints abo
 
 ## How this guide was put together
 
-We relied on published investigations that separated the products from one another, and on public guidance about sideloaded apps. We didn't test any MovieBox APK and don't link to one. The Droidaku team runs other websites, and one of them covers a MovieBox-named app, so we have an interest in this topic. Please send corrections [through GitHub](https://github.com/NataliaItani/Droidaku/issues).
+We relied on published investigations that separated the products from one another, and on public guidance about sideloaded apps. We didn't test any MovieBox APK for this article. The Droidaku team also runs movieboxpro.net, which is linked once above and offers a download of the app it covers, so we have an interest in this topic. Please send corrections [through GitHub](https://github.com/NataliaItani/Droidaku/issues).
