@@ -2,6 +2,12 @@
 title: "Best Anime Tracker Apps: MyAnimeList, AniList, Kitsu or Simkl?"
 description: "Pick an anime tracker you'll still use next year. Compare MyAnimeList, AniList, Kitsu and Simkl on alerts, imports, scoring, phone apps and backups."
 category: anime
+order: 4
+image:
+  path: /assets/img/best-anime-tracker-apps.webp
+  width: 1200
+  height: 630
+  alt: "Clipboard checklist with progress bars and a pencil"
 ---
 An anime tracker solves a small, constant problem. You open a show after two months and can't remember whether you stopped at episode 7 or 8. It also solves a bigger one, which is deciding what to watch next when you've already seen everything your friends suggest.
 
@@ -183,6 +189,8 @@ If your club meets regularly, one person can keep a list on a separate account a
 ## Follow a new season without drowning
 
 About four times a year, dozens of new shows begin within two weeks. Trackers are at their best here if you use a filter.
+
+<figure><img src="{{ '/assets/img/best-anime-tracker-apps-diagram.webp' | relative_url }}" width="1200" height="624" loading="lazy" decoding="async" alt="Bars showing 10 to 15 shows marked, half or fewer kept, then 3 to 5 followed each season"><figcaption>Start wide, then cut quickly.</figcaption></figure>
 
 Open the seasonal chart a week before it starts. Mark everything that looks interesting as "Plan to watch", without limits. Ten or fifteen titles are fine at this point.
 

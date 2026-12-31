@@ -2,6 +2,12 @@
 title: "Nekopoi Explained: APK Risks, Blocks and Safer Choices"
 description: "What Nekopoi is, why its site keeps moving, what an unofficial Nekopoi APK can do to your phone, and how to remove one properly. For adult readers."
 category: apk
+order: 4
+image:
+  path: /assets/img/nekopoi-explained.webp
+  width: 1200
+  height: 630
+  alt: "Phone with a warning triangle and permission switches beside a shield"
 ---
 Nekopoi is an Indonesian-language website and Android app known mainly for adult anime. It isn't in the Google Play Store, its web address changes often, and many of the files that carry its name come from people who have nothing to do with it. That combination makes it one of the riskier names to type into a search box.
 
@@ -77,6 +83,8 @@ A single "No" from that table is enough to remove the app. You don't need to wor
 ## How to remove it completely
 
 Uninstalling is normally simple. Bad apps try to make it difficult, so do these steps in order.
+
+<figure><img src="{{ '/assets/img/nekopoi-explained-diagram.webp' | relative_url }}" width="1200" height="750" loading="lazy" decoding="async" alt="Four steps to remove a doubtful Android app: airplane mode, access off, uninstall, scan"><figcaption>Follow the order, because a bad app can block its own removal.</figcaption></figure>
 
 Turn on airplane mode first. It stops the app from sending anything while you work.
 

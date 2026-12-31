@@ -2,6 +2,12 @@
 title: "MovieBox: Which App Is Which, and Is Any of Them Safe?"
 description: "MovieBox is a name shared by several unrelated apps. Learn to tell them apart, read the warning signs, check what you installed and find legal free films."
 category: apk
+order: 3
+image:
+  path: /assets/img/moviebox-which-app-is-which.webp
+  width: 1200
+  height: 630
+  alt: "Five similar clapperboards, one a different colour, and a question mark"
 ---
 Ask ten people about MovieBox and you may hear about five different apps. One is a film discovery tool in an app store. One is an Android file passed around on websites. One was a Nigerian site that the authorities took offline. They share a name and little else, so "is MovieBox safe?" has no single answer until you know which one you have.
 
@@ -33,6 +39,8 @@ So when an article announces that "MovieBox has shut down" or that "MovieBox is 
 ## Work out which one you have
 
 You need about two minutes and the phone in your hand.
+
+<figure><img src="{{ '/assets/img/moviebox-which-app-is-which-diagram.webp' | relative_url }}" width="1200" height="780" loading="lazy" decoding="async" alt="Decision chart for identifying a MovieBox app by whether it came from an app store or a website"><figcaption>Start with where the app came from.</figcaption></figure>
 
 **Look at where it came from.** On Android, open Settings, then Apps, choose the app and scroll to the bottom of the App info page. Most phones show the source under "App details" or "Store". If it says Google Play, tap it and read the developer's name on the listing. If it names your browser, a file manager or "package installer", it was sideloaded.
 

@@ -2,6 +2,12 @@
 title: "Best Anime Apps for Offline Viewing: Download Rules Compared"
 description: "Which anime apps allow downloads, when episodes expire, how much storage a season needs, and a checklist so nothing fails once you're on the plane."
 category: anime
+order: 3
+image:
+  path: /assets/img/anime-apps-offline-download-rules.webp
+  width: 1200
+  height: 630
+  alt: "Aeroplane window beside a tablet with a finished download"
 ---
 Every anime fan learns this once. You download a season the night before a flight, open the app at 10,000 metres, and it asks you to go online to confirm your licence. The download button is easy to find. The rules behind it are not.
 
@@ -78,6 +84,8 @@ Our list of [free anime by country]({{ '/free-anime-apps-legal-by-country/' | re
 ## How much space do you need?
 
 An anime episode runs for about 24 minutes. Sizes depend on the service, but these figures are good enough for planning.
+
+<figure><img src="{{ '/assets/img/anime-apps-offline-download-rules-diagram.webp' | relative_url }}" width="1200" height="624" loading="lazy" decoding="async" alt="Estimated storage for 12 episodes: 1.2 to 1.8 GB low, 2.4 to 4.2 GB medium, 6 to 12 GB high"><figcaption>Our estimates for a season of 12 episodes.</figcaption></figure>
 
 | Quality | One episode | 12 episodes | 24 episodes |
 |---|---|---|---|

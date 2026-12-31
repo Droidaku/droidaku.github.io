@@ -2,6 +2,12 @@
 title: "Reaction Time Test: What Is a Good Score for Your Age?"
 description: "Is 250 ms good? Compare your reaction time test result with published studies, see how much age really changes it, and learn which gains are real."
 category: tools
+order: 3
+image:
+  path: /assets/img/reaction-time-test-good-score-by-age.webp
+  width: 1200
+  height: 630
+  alt: "Bell curve with a marker showing one person's score"
 ---
 You clicked, the page said 262 ms, and now you want to know whether that's good. For a visual test on a normal computer or phone, it's an ordinary, healthy result. Most adults land between about 200 and 300 milliseconds, and part of that number belongs to your device.
 
@@ -37,6 +43,8 @@ Compare that with your setting. Your screen and mouse were not measured. If the 
 ## How much does age matter?
 
 Less than most charts claim, at least for this simple kind of test.
+
+<figure><img src="{{ '/assets/img/reaction-time-test-good-score-by-age-diagram.webp' | relative_url }}" width="1200" height="624" loading="lazy" decoding="async" alt="Bars comparing a 231 ms average, 213 ms after removing equipment delay, and about 22 ms slowing over 40 years"><figcaption>Figures from the 2015 study of 1,469 adults. The 40-year figure is our calculation from its yearly rate.</figcaption></figure>
 
 In the study above, reaction time rose by 0.55 ms for each year of age. In the second group it was 0.45 ms. Do the arithmetic and the result is surprising:
 

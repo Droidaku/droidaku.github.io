@@ -1,6 +1,15 @@
 ---
 layout: default
 ---
-<section class="hero"><h1>Android apps, handy tools and anime games, explained properly</h1>
-<p>Guides for people who like to know what a file does before they tap install, why a tool gives the number it gives, and how to keep a heavy anime game smooth on an ordinary phone.</p></section>
-{% include list.html posts=site.posts %}
+<section class="hero"><h1>Droidaku makes Android apps, online tools and anime easy to understand</h1>
+<p>Find out what an app does before you install it, what a tool really measures, and which anime service suits the way you watch.</p></section>
+{% assign apk = site.posts | where: "category", "apk" | sort: "order" %}{% assign tools = site.posts | where: "category", "tools" | sort: "order" %}{% assign anime = site.posts | where: "category", "anime" | sort: "order" %}
+<section class="topic apk"><h2>Know your apps and APK files</h2>
+<p>Check a file, read the warning signs and undo a bad install.</p>
+{% include list.html posts=apk %}</section>
+<section class="topic tools"><h2>Get more from online tools</h2>
+<p>How they work, what they can't do, and how to use them safely.</p>
+{% include list.html posts=tools %}</section>
+<section class="topic anime"><h2>Watch and play anime your way</h2>
+<p>Legal apps, offline viewing, trackers and smoother games.</p>
+{% include list.html posts=anime %}</section>

@@ -2,6 +2,12 @@
 title: "TheTVApp Is Offline: What Happened and Where to Watch Now"
 description: "TheTVApp went dark on June 6, 2026. See the confirmed timeline, how to spot copycat sites, and which legal service carries each channel or league you lost."
 category: tools
+order: 2
+image:
+  path: /assets/img/thetvapp-offline-what-happened.webp
+  width: 1200
+  height: 630
+  alt: "Old television showing colour bars and a no-signal cross"
 ---
 TheTVApp is not coming back when you refresh the page. The original site at thetvapp.to stopped responding on June 6, 2026, and status checks published in late December 2026 still found it unreachable. Every site using the name today is run by somebody else.
 
@@ -18,6 +24,8 @@ If a page tells you it is the official replacement, it is asking you to trust a 
 ## What we know, in order
 
 The dates below come from [a status page that tracks the outage](https://tvappto.org/) and cites the US Department of Justice, TorrentFreak and DigitBin, among others.
+
+<figure><img src="{{ '/assets/img/thetvapp-offline-what-happened-diagram.webp' | relative_url }}" width="1200" height="831" loading="lazy" decoding="async" alt="Timeline of TheTVApp from the December 2025 outage to its December 2026 status"><figcaption>The confirmed dates at a glance.</figcaption></figure>
 
 | Date | What happened |
 |---|---|

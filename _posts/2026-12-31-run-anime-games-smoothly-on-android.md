@@ -2,6 +2,12 @@
 title: "How to Run Heavy Anime Games Smoothly on an Ordinary Android Phone"
 description: "Fix lag, heat and storage trouble in big anime games on Android. Which graphics settings to lower first, and how to keep your account safe."
 category: anime
+order: 5
+image:
+  path: /assets/img/run-anime-games-smoothly-on-android.webp
+  width: 1200
+  height: 630
+  alt: "Phone running a colourful landscape game beside a thermometer"
 ---
 Open-world anime games ask a lot from a phone. Titles such as Genshin Impact and Wuthering Waves draw large landscapes, glowing attacks and detailed characters at the same time, then expect the phone to keep that up for an hour. A mid-range device can often manage it, but rarely on the settings the game picks by itself.
 
@@ -22,6 +28,8 @@ And if the picture stays smooth while enemies freeze or your attacks register la
 ## Lower these settings first
 
 Not all graphics options cost the same. This order gives you the most speed for the least visible damage.
+
+<figure><img src="{{ '/assets/img/run-anime-games-smoothly-on-android-diagram.webp' | relative_url }}" width="1200" height="675" loading="lazy" decoding="async" alt="Pixels drawn at render scale 1.0, 0.8 and 0.6: 100, 64 and 36 percent"><figcaption>Why a small drop in render scale saves so much work.</figcaption></figure>
 
 **Render resolution** comes first. It controls how many pixels the game draws before stretching the picture to fit your screen, and the savings are bigger than they sound. At 0.8 the game draws 80 percent of the width and 80 percent of the height, which is only 64 percent of the pixels. On a small phone screen the difference is hard to spot.
 

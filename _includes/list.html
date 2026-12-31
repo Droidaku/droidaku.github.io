@@ -1,4 +1,4 @@
 <ul class="list">
-{% for p in include.posts %}<li class="{{ p.category }}"><a href="{{ p.url | relative_url }}"><span class="tag">{{ p.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' }}</span>
-<strong>{{ p.title }}</strong><span class="d">{{ p.description }}</span></a></li>
+{% for p in include.posts %}<li class="{{ p.category }}"><a href="{{ p.url | relative_url }}"><img src="{{ p.image.path | relative_url }}" width="1200" height="630" alt="" {% if page.url != "/" or p.category != "apk" %}loading="lazy" {% endif %}decoding="async"><span class="txt"><span class="tag">{{ p.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' }}</span>
+<strong>{{ p.title }}</strong><span class="d">{{ p.description }}</span></span></a></li>
 {% endfor %}</ul>

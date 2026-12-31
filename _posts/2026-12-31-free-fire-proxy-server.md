@@ -2,6 +2,12 @@
 title: "Free Fire Proxy Server: What It Really Does and Why Bans Follow"
 description: "What a proxy can and can't change in Free Fire, which claims are impossible, what Garena bans for, and safe ways to lower ping without risking your account."
 category: apk
+order: 2
+image:
+  path: /assets/img/free-fire-proxy-server.webp
+  width: 1200
+  height: 630
+  alt: "Phone connected through a middle point to a stack of game servers"
 ---
 A proxy server is an ordinary piece of internet plumbing. It passes your traffic along on your behalf. In Free Fire circles the phrase has come to mean something else: an app or a set of phone settings that promises headshots, aim assistance or free diamonds. The first meaning can't do those things, and the second gets accounts banned.
 
@@ -16,6 +22,8 @@ A real proxy changes the route your data takes. It can sometimes lower ping if y
 ## What happens when you fire a shot
 
 Knowing how the game talks to its server makes the rest easy to follow.
+
+<figure><img src="{{ '/assets/img/free-fire-proxy-server-diagram.webp' | relative_url }}" width="1200" height="630" loading="lazy" decoding="async" alt="Diagram of phone, proxy and server showing that the diamond balance is kept on the server"><figcaption>A proxy sits in the middle. Your balance doesn't.</figcaption></figure>
 
 Your phone draws the match and records what you do. When you move or shoot, it sends a small message to Garena's server. The server collects messages from everyone in the match, decides what happened, and sends the result back. This happens many times every second.
 

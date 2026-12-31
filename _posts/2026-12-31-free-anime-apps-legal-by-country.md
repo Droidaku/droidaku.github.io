@@ -2,6 +2,12 @@
 title: "Free Anime Apps That Are Legal, Sorted by Where You Live"
 description: "Free, legal anime apps for the US, Canada, UK, India, Indonesia, Pakistan, the Philippines and more. What each one offers and what the catch is."
 category: anime
+order: 2
+image:
+  path: /assets/img/free-anime-apps-legal-by-country.webp
+  width: 1200
+  height: 630
+  alt: "Globe with play-button map pins on several continents"
 ---
 Lists of free anime apps are nearly always written for the United States. Follow one from Lahore, Jakarta or Manila and half the links tell you the service isn't available. The other half are pirate sites with a friendly description.
 
@@ -140,6 +146,8 @@ Prepaid mobile plans are another source. Operators in Asia, Africa and Latin Ame
 | 480p | 150 to 250 MB |
 | 720p | 350 to 600 MB |
 | 1080p | 700 MB to 1.2 GB |
+
+<figure><img src="{{ '/assets/img/free-anime-apps-legal-by-country-diagram.webp' | relative_url }}" width="1200" height="774" loading="lazy" decoding="async" alt="Estimated data for a 24-minute episode at 360p, 480p, 720p and 1080p"><figcaption>Our estimates. Services compress video differently.</figcaption></figure>
 
 These are estimates, because services compress video differently. Anime has large areas of flat colour and usually needs less than live action.
 

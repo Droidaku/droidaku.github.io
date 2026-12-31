@@ -2,6 +2,12 @@
 title: "Best Anime Apps, Matched to What You Actually Watch"
 description: "Crunchyroll, Netflix, HIDIVE, Tubi and more, chosen by viewing habit. Includes current US prices, a cost-per-episode check and a two-month plan."
 category: anime
+order: 1
+image:
+  path: /assets/img/best-anime-apps-by-what-you-watch.webp
+  width: 1200
+  height: 630
+  alt: "Grid of colourful animated landscape thumbnails with a play button"
 ---
 Most lists of the best anime apps put Crunchyroll first and stop thinking. It does have the largest dedicated library. It's also poor value for somebody who watches one Netflix exclusive a year, and useless for a person who only wants 1980s films. The best app depends on the shows you'll really press play on.
 
@@ -90,6 +96,8 @@ Look at what you have before adding something new.
 ## The cost-per-episode check
 
 Monthly prices are hard to judge on their own. Divide the price by the number of episodes you really watch.
+
+<figure><img src="{{ '/assets/img/best-anime-apps-by-what-you-watch-diagram.webp' | relative_url }}" width="1200" height="624" loading="lazy" decoding="async" alt="Cost per episode on a $9.99 plan: $1.25 for 8 episodes, $0.77 for 13 and $0.33 for 30"><figcaption>The same plan costs very different amounts per episode.</figcaption></figure>
 
 Say you follow three weekly shows. That's about 12 or 13 episodes a month. On a $9.99 plan each one costs around 80 cents. Someone who watches an episode every evening pays about 33 cents.
 

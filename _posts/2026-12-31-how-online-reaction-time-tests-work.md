@@ -2,6 +2,12 @@
 title: "How Online Reaction Time Tests Work, and Why Your Screen Changes the Score"
 description: "What a browser reaction time test really measures, how much delay your screen and mouse add, and how to get a score you can compare fairly."
 category: tools
+order: 4
+image:
+  path: /assets/img/how-online-reaction-time-tests-work.webp
+  width: 1200
+  height: 630
+  alt: "Green test screen with a cursor next to a stopwatch"
 ---
 Take the same reaction test on a phone, a laptop and a gaming monitor, and you will probably get three different scores. Your brain didn't change between them. A browser test records your reaction plus every delay in the hardware and software around you, then shows the total as a single number.
 
@@ -10,6 +16,8 @@ Once you know where the extra milliseconds come from, the score becomes much mor
 ## What the number contains
 
 A simple visual test shows a colour change and waits for you to click. Between those two moments, all of this has to happen:
+
+<figure><img src="{{ '/assets/img/how-online-reaction-time-tests-work-diagram.webp' | relative_url }}" width="1200" height="495" loading="lazy" decoding="async" alt="Bar showing a reaction score made of screen delay, your reaction and input delay"><figcaption>Only the middle part of the score is you.</figcaption></figure>
 
 1. The browser decides to change the colour and draws a new frame.
 2. The screen receives that frame and its pixels change.

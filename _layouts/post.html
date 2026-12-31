@@ -4,6 +4,7 @@ layout: default
 <article class="post {{ page.category }}">
 <p class="meta"><a class="tag" href="{{ '/' | append: page.category | append: '/' | relative_url }}">{{ page.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' }}</a> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
 <h1>{{ page.title }}</h1>
+<img class="lead" src="{{ page.image.path | relative_url }}" width="1200" height="630" alt="{{ page.image.alt }}" fetchpriority="high">
 {{ content }}
 </article>
 {% assign others = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}

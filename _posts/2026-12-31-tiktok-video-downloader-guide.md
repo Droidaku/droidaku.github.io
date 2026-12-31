@@ -2,6 +2,12 @@
 title: "TikTok Video Downloader Guide: Save Clips Without the Traps"
 description: "Save TikTok videos on Android, iPhone or PC. When the built-in option works, how web downloaders get a clean file, why links fail, and what reposting allows."
 category: tools
+order: 1
+image:
+  path: /assets/img/tiktok-video-downloader-guide.webp
+  width: 1200
+  height: 630
+  alt: "Phone playing a video with an arrow to a downloaded file"
 ---
 There are two ways to save a TikTok video. TikTok's own **Save video** button works when the creator allows it. A web downloader takes the post's link and gives you an MP4 file, usually without the moving logo. Which one you need depends on the video, and on what you plan to do with it.
 
@@ -40,6 +46,8 @@ Better still, keep the project outside TikTok. If you edit in CapCut, InShot or 
 ## How a web downloader works
 
 Knowing the steps makes it easier to see what a page needs from you and what it doesn't.
+
+<figure><img src="{{ '/assets/img/tiktok-video-downloader-guide-diagram.webp' | relative_url }}" width="1200" height="750" loading="lazy" decoding="async" alt="Four steps from copying a TikTok link to saving an MP4 file"><figcaption>What happens after you paste a link.</figcaption></figure>
 
 A TikTok link points to a web page. That page contains the information the player needs, including the address of the video file on TikTok's servers. The watermark isn't necessarily part of that file. In many cases the logo is added to the copy you save through the app, while the version used for playback is clean.
 

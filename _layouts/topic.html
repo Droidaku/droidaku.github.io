@@ -3,4 +3,4 @@ layout: default
 ---
 <div class="post"><h1>{{ page.title }}</h1>
 {{ content }}</div>
-{% assign ps = site.posts | where: "category", page.topic %}{% include list.html posts=ps %}
+{% assign ps = site.posts | where: "category", page.topic | sort: "order" %}{% include list.html posts=ps %}

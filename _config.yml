@@ -1,12 +1,13 @@
 title: Droidaku
-tagline: Android apps, online tools and anime games
-description: "Droidaku publishes practical guides to Android apps and APK files, free online tools, and anime games on mobile, written in plain language."
+tagline: Android App, APK, Tool and Anime Guides
+description: "Droidaku explains Android apps, APK files, online tools and anime in plain language. Check files safely, pick better apps and get more from your phone."
 url: https://nataliaitani.github.io
 baseurl: "/Droidaku"
 lang: en
 permalink: /:title/
 author:
   name: Droidaku Team
+logo: /assets/logo.png
 social:
   name: Droidaku
 plugins:
@@ -14,6 +15,8 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
 defaults:
+  - scope: {path: ""}
+    values: {image: {path: /assets/img/droidaku.webp, width: 1200, height: 630, alt: "Droidaku logo"}}
   - scope: {path: "", type: posts}
     values: {layout: post}
 webmaster_verifications:

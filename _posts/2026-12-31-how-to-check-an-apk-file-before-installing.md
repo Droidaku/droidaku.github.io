@@ -2,6 +2,12 @@
 title: "How to Check an APK File Before You Install It"
 description: "Check an APK's hash, signing certificate, package name and permissions before installing it, with the exact commands for Windows, Mac, Linux and Android."
 category: apk
+order: 1
+image:
+  path: /assets/img/how-to-check-an-apk-file-before-installing.webp
+  width: 1200
+  height: 630
+  alt: "Magnifying glass showing a fingerprint beside a sealed package with a tick"
 ---
 An APK file can carry the right icon, the right name and the right version number and still be a different app from the one you wanted. All three are plain data that anyone can copy. What nobody can copy is the developer's private signing key, and that makes an APK much easier to check than most people assume.
 
@@ -18,6 +24,8 @@ Since the archive can be unpacked, changed and packed again, the contents alone 
 ## Start with the package name
 
 Every Android app has a package name such as `org.mozilla.firefox`. It is the app's real identity on your phone. Two apps can both be called "Firefox", but a phone can only hold one app with that package name per user profile.
+
+<figure><img src="{{ '/assets/img/how-to-check-an-apk-file-before-installing-diagram.webp' | relative_url }}" width="1200" height="750" loading="lazy" decoding="async" alt="Four APK checks: package name, SHA-256 hash, signing certificate and permissions, with what each one tells you"><figcaption>Four checks, from quickest to most thorough.</figcaption></figure>
 
 If the app is on Google Play, open its page in a browser and look at the address. The part after `id=` is the package name. Compare it character by character with the one in your file. Lookalikes tend to rely on small edits, such as an extra letter, a swapped word, or `.pro` added at the end.
 
