@@ -194,4 +194,4 @@ If they've already lost money, help them call the bank straight away. The first 
 
 ## How this guide was put together
 
-We used public reports and general Android documentation. We didn't install the app or visit the site, so we make no claim about what any particular version contains. Where a source only shows suspicion, we have said so. Corrections are welcome [on GitHub](https://github.com/NataliaItani/Droidaku/issues).
+We used public reports and general Android documentation. We didn't install the app or visit the site, so we make no claim about what any particular version contains. Where a source only shows suspicion, we have said so. Corrections are welcome [on GitHub](https://github.com/Droidaku/droidaku.github.io/issues).

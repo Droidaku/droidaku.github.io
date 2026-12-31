@@ -224,4 +224,4 @@ Shows also take breaks, for recap episodes, sports broadcasts or production dela
 
 ## How this guide was put together
 
-We used the services' own store listings and documentation, together with public comparisons, and drew on general knowledge of how each one works. We have no connection with any of them. Features change, so if something here is out of date, [please report it](https://github.com/NataliaItani/Droidaku/issues).
+We used the services' own store listings and documentation, together with public comparisons, and drew on general knowledge of how each one works. We have no connection with any of them. Features change, so if something here is out of date, [please report it](https://github.com/Droidaku/droidaku.github.io/issues).

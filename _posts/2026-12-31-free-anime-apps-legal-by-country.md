@@ -217,4 +217,4 @@ Be alert to the difference between an advert and a trick. On an official app, an
 
 ## How this guide was put together
 
-We used published reviews from 2026 for the US services and general knowledge of regional distributors for the rest. We couldn't test each service from every country, and rights change monthly, so treat the regional lists as places to look first. If something no longer works where you live, [send us your country and the service](https://github.com/NataliaItani/Droidaku/issues) and we'll correct the page.
+We used published reviews from 2026 for the US services and general knowledge of regional distributors for the rest. We couldn't test each service from every country, and rights change monthly, so treat the regional lists as places to look first. If something no longer works where you live, [send us your country and the service](https://github.com/Droidaku/droidaku.github.io/issues) and we'll correct the page.

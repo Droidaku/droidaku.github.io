@@ -1,14 +1,14 @@
 title: Droidaku
 tagline: Android App, APK, Tool and Anime Guides
 description: "Droidaku explains Android apps, APK files, online tools and anime in plain language. Check files safely, pick better apps and get more from your phone."
-url: https://nataliaitani.github.io
-baseurl: "/Droidaku"
+url: https://droidaku.github.io
+baseurl: ""
 lang: en
 permalink: /:title/
 author:
   name: Droidaku Team
   type: Organization
-  url: https://nataliaitani.github.io/Droidaku/about/
+  url: https://droidaku.github.io/about/
 logo: /assets/logo.png
 social:
   name: Droidaku

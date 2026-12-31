@@ -207,4 +207,4 @@ Not everyone who beats you is cheating. Watch the replay before you report. Good
 
 ## How this guide was put together
 
-The ban reasons come from Garena's published notice. The explanations of networks and certificates are general technical knowledge. We didn't buy, install or test any cheat for this guide. The Droidaku team also runs astutebetaservers.net, which is linked once above, so we have an interest in that topic. Tell us about mistakes [on GitHub](https://github.com/NataliaItani/Droidaku/issues).
+The ban reasons come from Garena's published notice. The explanations of networks and certificates are general technical knowledge. We didn't buy, install or test any cheat for this guide. The Droidaku team also runs astutebetaservers.net, which is linked once above, so we have an interest in that topic. Tell us about mistakes [on GitHub](https://github.com/Droidaku/droidaku.github.io/issues).

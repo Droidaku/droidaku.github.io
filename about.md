@@ -12,4 +12,4 @@ The people behind Droidaku also run other websites, including reactiontimestest.
 
 ## Contact and corrections
 
-If something here is wrong or out of date, [open an issue on GitHub](https://github.com/NataliaItani/Droidaku/issues). Tell us which page and what needs changing.
+If something here is wrong or out of date, [open an issue on GitHub](https://github.com/Droidaku/droidaku.github.io/issues). Tell us which page and what needs changing.

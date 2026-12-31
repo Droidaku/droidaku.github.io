@@ -220,4 +220,4 @@ If you manage several clients or a brand, ask them for the original files throug
 
 ## How this guide was put together
 
-The information on TikTok's own settings comes from TikTok's help centre. The rest is general knowledge of how web video works. Droidaku's team also runs iSnaptik, which is linked once above. We aren't connected to TikTok or ByteDance. Menus change with app updates, so if a step looks different on your phone, [let us know](https://github.com/NataliaItani/Droidaku/issues).
+The information on TikTok's own settings comes from TikTok's help centre. The rest is general knowledge of how web video works. Droidaku's team also runs iSnaptik, which is linked once above. We aren't connected to TikTok or ByteDance. Menus change with app updates, so if a step looks different on your phone, [let us know](https://github.com/Droidaku/droidaku.github.io/issues).

@@ -191,4 +191,4 @@ Write down which channel is where on a card beside the TV. It looks old-fashione
 
 ## How this guide was put together
 
-We compared several published status pages about TheTVApp, including the ones linked above, and kept only details that more than one of them reported or that were attributed to a named source. We didn't visit or test unlicensed streams, and we don't link to mirrors. Channel and league information is a general guide to US rights and changes between seasons. If something has moved, [open a correction](https://github.com/NataliaItani/Droidaku/issues) and we'll update it.
+We compared several published status pages about TheTVApp, including the ones linked above, and kept only details that more than one of them reported or that were attributed to a named source. We didn't visit or test unlicensed streams, and we don't link to mirrors. Channel and league information is a general guide to US rights and changes between seasons. If something has moved, [open a correction](https://github.com/Droidaku/droidaku.github.io/issues) and we'll update it.

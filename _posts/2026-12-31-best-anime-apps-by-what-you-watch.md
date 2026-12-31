@@ -213,4 +213,4 @@ Then enter your episode number in a tracker. When the show comes back a year fro
 
 ## How this guide was put together
 
-Prices and features come from comparisons published in the second half of 2026, linked where we used them. Where sources disagreed, we've said so. We haven't been paid by any service and use no affiliate links. Catalogues and prices change often, so confirm them on the service's own page. Something wrong? [Tell us](https://github.com/NataliaItani/Droidaku/issues).
+Prices and features come from comparisons published in the second half of 2026, linked where we used them. Where sources disagreed, we've said so. We haven't been paid by any service and use no affiliate links. Catalogues and prices change often, so confirm them on the service's own page. Something wrong? [Tell us](https://github.com/Droidaku/droidaku.github.io/issues).

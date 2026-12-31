@@ -204,4 +204,4 @@ Don't compare a phone result with one from a computer. Make two separate lists. 
 
 ## How this guide was put together
 
-The averages and age effects come from the studies linked in the text, and we have noted where they disagree. The score bands and testing routine are our own practical suggestions. This page is general information and doesn't replace medical advice. The Droidaku team also runs reactiontimestest.com. Corrections go [here](https://github.com/NataliaItani/Droidaku/issues).
+The averages and age effects come from the studies linked in the text, and we have noted where they disagree. The score bands and testing routine are our own practical suggestions. This page is general information and doesn't replace medical advice. The Droidaku team also runs reactiontimestest.com. Corrections go [here](https://github.com/Droidaku/droidaku.github.io/issues).

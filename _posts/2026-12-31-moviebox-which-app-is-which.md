@@ -186,4 +186,4 @@ Finally, search for the name together with "refund" or "charged". Complaints abo
 
 ## How this guide was put together
 
-We relied on published investigations that separated the products from one another, and on public guidance about sideloaded apps. We didn't test any MovieBox APK for this article. The Droidaku team also runs movieboxpro.net, which is linked once above and offers a download of the app it covers, so we have an interest in this topic. Please send corrections [through GitHub](https://github.com/NataliaItani/Droidaku/issues).
+We relied on published investigations that separated the products from one another, and on public guidance about sideloaded apps. We didn't test any MovieBox APK for this article. The Droidaku team also runs movieboxpro.net, which is linked once above and offers a download of the app it covers, so we have an interest in this topic. Please send corrections [through GitHub](https://github.com/Droidaku/droidaku.github.io/issues).

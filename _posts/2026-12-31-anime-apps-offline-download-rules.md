@@ -210,4 +210,4 @@ And save a screenshot of your boarding pass and hotel address before you fill th
 
 ## How this guide was put together
 
-The rules come from the linked comparisons, store listings and help pages. We've pointed out figures that we couldn't confirm in an official source. Storage sizes and episode counts are our own estimates. If an app shows you something different, trust the app, and [send us the new number](https://github.com/NataliaItani/Droidaku/issues).
+The rules come from the linked comparisons, store listings and help pages. We've pointed out figures that we couldn't confirm in an official source. Storage sizes and episode counts are our own estimates. If an app shows you something different, trust the app, and [send us the new number](https://github.com/Droidaku/droidaku.github.io/issues).
