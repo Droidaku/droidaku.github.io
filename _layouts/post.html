@@ -2,9 +2,11 @@
 layout: default
 ---
 <article class="post {{ page.category }}">
-<p class="meta"><a class="tag" href="{{ '/' | append: page.category | append: '/' | relative_url }}">{{ page.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' }}</a> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+{% assign catname = page.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' %}<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Droidaku</a> <span aria-hidden="true">/</span> <a class="tag" href="{{ '/' | append: page.category | append: '/' | relative_url }}">{{ catname }}</a></nav>
 <h1>{{ page.title }}</h1>
+<p class="meta">By Droidaku Team, <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
 <img class="lead" src="{{ page.image.path | relative_url }}" width="1200" height="630" alt="{{ page.image.alt }}" fetchpriority="high">
+{% include toc.html html=content %}
 {{ content }}
 </article>
 {% assign others = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}

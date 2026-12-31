@@ -38,3 +38,10 @@ figure{margin:1.8rem 0}figure img{display:block;width:100%;height:auto;border-ra
 article.post{margin-inline:auto}
 @media(min-width:60rem){.topic.apk .list,.topic.tools .list{grid-template-columns:repeat(4,1fr)}
 .topic.anime .list{grid-template-columns:repeat(3,1fr)}.topic.anime .list li:first-child{grid-column:span 2}.topic.anime .list li:first-child img{aspect-ratio:2.6;object-fit:cover}}
+.crumbs{display:block;color:var(--mut);font-size:.95rem}.crumbs a{padding:0}
+.meta{margin:-.6rem 0 1.4rem}.meta time{margin:0}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.35rem 1.2rem;margin:0 0 1.8rem}
+.toc summary{cursor:pointer;font-weight:700;padding:.6rem 0}.toc nav{display:block}
+.toc ol{margin:.2rem 0 .8rem;padding-left:1.6rem;font-size:.98rem;line-height:1.45}.toc li{padding:.22rem 0;break-inside:avoid}.toc nav a{padding:0;color:var(--link)}
+@media(min-width:45rem){.toc ol{columns:2;column-gap:2.5rem}}
+h2{scroll-margin-top:1rem}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

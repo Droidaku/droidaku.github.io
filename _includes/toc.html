@@ -1,0 +1,4 @@
+{% assign parts = include.html | split: '<h2 id="' %}{% if parts.size > 4 %}<details class="toc" open><summary>In this guide</summary><nav aria-label="Table of contents"><ol>
+{% for part in parts offset:1 %}{% assign id = part | split: '"' | first %}{% assign rest = part | split: '</h2>' | first %}{% assign text = rest | remove_first: id | remove_first: '">' | strip_html %}<li><a href="#{{ id }}">{{ text }}</a></li>
+{% endfor %}</ol></nav></details>
+<script>if(innerWidth<720)document.querySelector('.toc').removeAttribute('open')</script>{% endif %}
