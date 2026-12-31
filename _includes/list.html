@@ -1,0 +1,4 @@
+<ul class="list">
+{% for p in include.posts %}<li class="{{ p.category }}"><a href="{{ p.url | relative_url }}"><span class="tag">{{ p.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' }}</span>
+<strong>{{ p.title }}</strong><span class="d">{{ p.description }}</span></a></li>
+{% endfor %}</ul>

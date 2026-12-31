@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="post {{ page.category }}">
+<p class="meta"><a class="tag" href="{{ '/' | append: page.category | append: '/' | relative_url }}">{{ page.category | replace: 'apk','APK' | replace: 'tools','Tools' | replace: 'anime','Anime' }}</a> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+<h1>{{ page.title }}</h1>
+{{ content }}
+</article>
+{% assign others = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
+{% if others.size > 0 %}<section class="more"><h2>Related guides</h2>{% include list.html posts=others %}</section>{% endif %}
