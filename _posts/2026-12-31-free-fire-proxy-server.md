@@ -23,7 +23,7 @@ Your account lives entirely on the server's side. Diamonds, skins, rank and char
 
 A proxy sits on the road between the phone and the server. It can forward messages, slow them down or drop them. If it could read and alter them, it could try to cheat. That last possibility is what the sold versions are about.
 
-## Two very different things with one name
+## Three different things with one name
 
 **A network proxy or VPN** forwards your traffic without understanding it. Companies, schools and travellers use them daily. It changes the address that websites see and the path the data takes.
 
